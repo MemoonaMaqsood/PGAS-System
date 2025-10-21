@@ -1,0 +1,194 @@
+Array
+(
+    [name] => Kylan Neal
+    [room] => Standard Room
+    [cnic] => 71
+    [email] => duje@mailinator.com
+    [Check_in] => 2008-12-15
+    [Check_out] => 2000-01-10
+    [message] => Aliqua Nemo molesti
+    [payment_method] => JazzCash
+    [send] => 
+)
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, Check_in, Check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('memoona', 'Modern Room', '86', 'rywise@mailinator.com', '', '', 'Eos nihil exercitati', CURTIME(), CURDATE(), 'EasyPaisa', 'Pending', 'pay_686fb53cd9a1d_1623605164e-17.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Jennifer Greene', 'Executive Room', '83', 'pojoj@mailinator.com', '', '', 'Saepe reprehenderit ', CURTIME(), CURDATE(), 'EasyPaisa', 'Pending', 'pay_686fb59288cf2_1623605164e-17.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Alfreda Sullivan', 'Standard Room', '33', 'nyqyviby@mailinator.com', '', '', 'Eum pariatur Anim e', CURTIME(), CURDATE(), 'EasyPaisa', 'Pending', 'pay_686fc101c0633_1623604271e-11.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Lewis Stevenson', 'Standard Room', '39', 'vejasymi@mailinator.com', '', '', 'Assumenda impedit s', CURTIME(), CURDATE(), 'JazzCash', 'Pending', 'pay_686fc14c40eba_pay_686f9e3497bc2_1623604271e-11.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Tallulah Leach', 'Standard Room', '87', 'feca@mailinator.com', '', '', 'Eveniet itaque dict', CURTIME(), CURDATE(), 'JazzCash', 'Pending', 'pay_686fc35f8338c_Screenshot (68).png')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Memoona Maqsood', 'Normal Room', '4', 'memoonamaqsood219@gmail.com', '', '', 'ureg ntly', CURTIME(), CURDATE(), 'JazzCash', 'Pending', 'pay_686fc434354e1_Screenshot (70).png')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Kato Chang', 'Standard Room', '76', 'curisudejo@mailinator.com', '', '', 'Et non quae nemo lab', CURTIME(), CURDATE(), 'EasyPaisa', 'Pending', 'pay_686fc9422c471_1623604441e-13.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Gwendolyn Forbes', 'Standard Room', '31', 'rabo@mailinator.com', '', '', 'Culpa ut esse simil', CURTIME(), CURDATE(), 'JazzCash', 'Pending', 'pay_686fc95a9f9a6_1623604271e-11.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Ruby Ray', 'Normal Room', '99', 'wedojobax@mailinator.com', '', '', 'Eum suscipit ipsum ', CURTIME(), CURDATE(), 'JazzCash', 'Pending', 'pay_686fca1b515f7_1623604441e-13.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Duncan Logan', 'Normal Room', '24', 'dutipekypu@mailinator.com', '', '', 'Eum aut necessitatib', CURTIME(), CURDATE(), 'EasyPaisa', 'Pending', 'pay_686fdc7402d36_1623604441e-13.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Latifah Mcleod', 'Standard Room', '41', 'sopuheneka@mailinator.com', '', '', 'Dolores est repudian', CURTIME(), CURDATE(), 'JazzCash', 'Pending', 'pay_686fe17344c45_1623604271e-11.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Nissim Hughes', 'Normal Room', '13', 'zefezydibe@mailinator.com', '', '', 'Et et ullam rerum cu', CURTIME(), CURDATE(), 'EasyPaisa', 'Pending', 'pay_6871667ace1ed_1623604271e-11.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Althea Garrett', 'Modern Room', '22', 'lubasad@mailinator.com', '', '', 'Saepe ullamco iusto ', CURTIME(), CURDATE(), 'EasyPaisa', 'Pending', 'pay_687fda2805257_1623604830e-16.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Bell Christensen', 'Furnished Room', '49', 'qecuvavev@mailinator.com', '', '', 'In ut itaque placeat', CURTIME(), CURDATE(), 'EasyPaisa', 'Pending', 'pay_688739841f2f8_1623604271e-11.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('moona', 'Normal Room', '36', 'vipewub@mailinator.com', '', '', 'Ut impedit ratione ', CURTIME(), CURDATE(), 'JazzCash', 'Pending', 'pay_68873a7fd2a24_1623604271e-11.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('mooona', 'Modern Room', '53', 'qokine@mailinator.com', '1987-06-05', '1990-10-25', 'Ad voluptatem laboru', CURTIME(), CURDATE(), 'JazzCash', 'Pending', 'pay_68873b010a443_1623605164e-17.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Evangeline Parrish', 'Normal Room', '48', 'qynykuc@mailinator.com', '1997-02-22', '2015-02-19', 'Magnam nulla expedit', CURTIME(), CURDATE(), 'JazzCash', 'Pending', 'pay_68873cd7f34d8_pay_686f9e3497bc2_1623604271e-11.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Brooke Griffin', 'Normal Room', '52', 'xowaf@mailinator.com', '2002-05-17', '2009-05-03', 'Reiciendis saepe ips', CURTIME(), CURDATE(), 'EasyPaisa', 'Pending', 'pay_68873f1715a93_1623610309m12.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Ezekiel Dunn', 'Normal Room', '2', 'zoviramove@mailinator.com', '1994-11-16', '1997-12-01', 'Facere ad veniam vo', CURTIME(), CURDATE(), 'EasyPaisa', 'Pending', 'pay_6888d55e67112_1623604830e-16.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Wallace Lott', 'Furnished Room', '12345-6789012-3', 'forelyx@mailinator.com', '2002-04-04', '2021-12-18', 'Qui perspiciatis at', CURTIME(), CURDATE(), 'JazzCash', 'Pending', 'pay_68b6d304c501f_1623604271e-11.jpg')
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Wallace Lott', 'Furnished Room', '12345-6789012-3', 'forelyx@mailinator.com', '2002-04-04', '2021-12-18', 'Qui perspiciatis at', CURTIME(), CURDATE(), 'JazzCash', 'Pending', 'pay_68b6d48aed349_1623604271e-11.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Moona', 'Executive Room', '12345-6789012-3', 'garumiruka@mailinator.com', '2020-01-27', '2003-12-06', 'Mollit fugiat harum', CURTIME(), CURDATE(), 'EasyPaisa', 'Pending', 'pay_68b6d55bc0b55_1623606706s-3.jpg')
+
+✅ Insert Successful!
+
+Running SQL:
+INSERT INTO booking 
+    (name, room, cnic, email, check_in, check_out, message, time, date, payment_method, payment_status, payment_proof)
+    VALUES 
+    ('Ifeoma Giles', 'Standard Room', '12345-6789012-3', 'xiryqivo@mailinator.com', '1970-02-02', '1998-11-27', 'Distinctio Ut omnis', CURTIME(), CURDATE(), 'EasyPaisa', 'Pending', 'pay_68f7c608b107c_WhatsApp Image 2025-09-28 at 08.51.19_25dc1a20.jpg')
+
+✅ Insert Successful!
+

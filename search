@@ -1,0 +1,13 @@
+<!-- Search Icon and Input -->
+<div style="position: relative; display: inline-block;">
+  <i class="fas fa-search" onclick="toggleSearch()" style="cursor: pointer;"></i>
+  <input type="text" id="searchInput" placeholder="Search..." style="display: none; margin-left: 10px;" onkeyup="searchFunction()">
+</div>
+
+<!-- Add Font Awesome (for icon) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<script>
+  function toggleSearch() {
+    var input = document.getElementById('searchInput');
+    input.style.display = input.s
